@@ -25,7 +25,7 @@ jobs:
       - name: Setup tools
         uses: ./.github/actions/setup-tools
       - name: Configure git
-        uses: kota65535/github-git-config-action@v2
+        uses: kota65535/github-git-config-action@v4
         with:
           user.name: github-actions[bot]
           user.email: 41898282+github-actions[bot]@users.noreply.github.com
